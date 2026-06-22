@@ -32,5 +32,5 @@ I'm currently working on developing end-to-end projects here on GitHub to showca
 I am actively seeking roles that leverage my technical background, security awareness, and project management foundations. Feel free to reach out if you'd like to collaborate or discuss opportunities!
 
 * 💼 **LinkedIn:** [(https://linkedin.com/in/your-profile-url)](https://www.linkedin.com/in/samantha-de-jesus-27036729a/)
-* 📧 **Email:** [your.email@email.com](mailto:samanthadj84@gmail.com)
+* 📧 **Email:** samanthadj84@gmail.com
   
